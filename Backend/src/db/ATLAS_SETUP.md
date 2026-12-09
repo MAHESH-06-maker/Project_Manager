@@ -70,7 +70,7 @@ mongodb+srv://mahesh:YOUR_PASSWORD@projectmanager.dzal1h5.mongodb.net/?retryWrit
 Open `Backend/.env` and add:
 
 ```
-MONGOOSE_URL=mongodb+srv://mahesh:YOUR_PASSWORD@projectmanager.dzal1h5.mongodb.net/?retryWrites=true&w=majority
+MONGOOSE_URL=mongooseURL
 PORT=3000
 CORS_ORIGIN=http://localhost:5173
 ```
