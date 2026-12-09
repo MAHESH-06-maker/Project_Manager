@@ -55,7 +55,7 @@ Your database needs a login, like an email + password.
 4. Copy the URL it gives you. It looks like this:
 
 ```
-mongodb+srv://mahesh:YOUR_PASSWORD@projectmanager.dzal1h5.mongodb.net/?retryWrites=true&w=majority
+mongodb+srv://<username>:<password>@<cluster-url>/<database>?retryWrites=true&w=majority
 ```
 
 5. **Replace** `<YOUR_PASSWORD>` with the real password from Step 4
@@ -70,7 +70,7 @@ mongodb+srv://mahesh:YOUR_PASSWORD@projectmanager.dzal1h5.mongodb.net/?retryWrit
 Open `Backend/.env` and add:
 
 ```
-MONGOOSE_URL=mongooseURL
+MONGOOSE_URL=
 PORT=3000
 CORS_ORIGIN=http://localhost:5173
 ```
