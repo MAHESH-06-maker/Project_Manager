@@ -70,7 +70,7 @@ mongodb+srv://<username>:<password>@<cluster-url>/<database>?retryWrites=true&w=
 Open `Backend/.env` and add:
 
 ```
-MONGOOSE_URL=
+MONGOOSE_URL=mongooseURL 
 PORT=3000
 CORS_ORIGIN=http://localhost:5173
 ```
