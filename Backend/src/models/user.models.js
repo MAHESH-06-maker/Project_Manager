@@ -78,7 +78,7 @@ UserSchema.methods.isPasswordCorrect = async function (password) {
     return await bcrypt.compare(password, this.password);
 }
 
-UserSchema.methods.generateAccessTokeb = function () {
+UserSchema.methods.generateAccessToken = function () {
     return jwt.sign({
         _id: this._id,
         username: this.username,
@@ -109,5 +109,5 @@ UserSchema.methods.generateTempToken = function (){
 
 }
 //Schema - > model (user)-> document (user1 user2)
-//method is applied on doc and static on model 
+//method is applied on doc and static on model  
 export const User = mongoose.model("User", UserSchema)
